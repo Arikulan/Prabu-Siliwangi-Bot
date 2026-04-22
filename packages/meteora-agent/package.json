@@ -1,0 +1,43 @@
+{
+  "name": "@prabu/meteora-agent",
+  "version": "1.0.0",
+  "description": "Autonomous Meteora DLMM liquidity management agent powered by AI",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "jest",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "meteora",
+    "dlmm",
+    "liquidity",
+    "solana",
+    "defi",
+    "autonomous",
+    "agent",
+    "ai"
+  ],
+  "author": "Prabu Siliwangi",
+  "license": "MIT",
+  "dependencies": {
+    "@meteora-ag/dlmm": "^1.9.4",
+    "@solana/web3.js": "^1.95.0",
+    "bn.js": "^5.2.1",
+    "bs58": "^5.0.0",
+    "node-cron": "^3.0.3",
+    "jsonrepair": "^3.13.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "@types/bn.js": "^5.1.1",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

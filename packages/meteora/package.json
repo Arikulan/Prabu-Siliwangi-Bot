@@ -1,0 +1,29 @@
+{
+  "name": "@prabu/meteora",
+  "version": "1.0.0",
+  "description": "Meteora DLMM service stub",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "meteora",
+    "dlmm",
+    "solana"
+  ],
+  "author": "Prabu Siliwangi",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.95.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.0",
+    "typescript": "^5.5.4"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
